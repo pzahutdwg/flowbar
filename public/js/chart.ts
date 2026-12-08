@@ -4,10 +4,10 @@ import Parallelogram from "./shapes/parallelogram.js"
 import Rectangle from "./shapes/rectangle.js"
 
 export default class Chart {
-    length = 8 // Number of layers to the chart
+    length = 10 // Number of layers to the chart
     shapeW = 100
     shapeH = 50
-    padding = 50
+    padding = 25
 
     generateChart(canvas: HTMLCanvasElement) {
         let y = this.padding
