@@ -30,8 +30,7 @@ export default class Shape {
         ctx.textBaseline = 'middle'
         ctx.fillStyle = 'black'
 
-        // ctx.font = `${Math.min(this.w, this.h) / 4}px Arial` // Scale font with the shape
-        ctx.font = '24px Arial'
+        ctx.font = `${Math.min(this.w, this.h) / 4}px Arial` // Scale font with the shape
 
         ctx.fillText(this.text, this.x + this.w / 2, this.y + this.h / 2)
     }

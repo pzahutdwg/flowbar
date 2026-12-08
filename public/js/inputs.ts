@@ -14,7 +14,17 @@ const inputs = {
         'Fly',
         'Shoot',
         'Throw',
-        'Block'
+        'Block',
+        'Grab',
+        'Kick',
+        'Duck',
+        'Sprint',
+        'Interact',
+        'Open',
+        'Close',
+        'Reload',
+        'Use item',
+        'Save game'
     ],
 
     diamond: [
@@ -32,12 +42,28 @@ const inputs = {
         'If inventory is full',
         'If boss is defeated',
         'If weapon is equipped',
-        'If shield is active'
+        'If shield is active',
+        'If key is collected',
+        'If door is locked',
+        'If player is falling',
+        'While enemies remain',
+        'For each item',
+        'If mana >= 20',
+        'If quest is complete',
+        'If timer has expired',
+        'If checkpoint reached',
+        'Unless health is zero'
     ],
 
     pill: [
         'Start',
-        'End'
+        'End',
+        'Pause',
+        'Resume',
+        'Restart',
+        'Main menu',
+        'Level complete',
+        'Game over'
     ],
 
     parallelogram: [
@@ -55,7 +81,17 @@ const inputs = {
         '"What is your favorite game?"',
         '"What is your favorite song?"',
         '"What is your favorite animal?"',
-        '"What is your favorite season?"'
+        '"What is your favorite season?"',
+        '"Do you want to continue?"',
+        '"Choose a direction."',
+        '"Enter a password."',
+        '"How many points do you want?"',
+        '"What level should we load?"',
+        '"Are you ready?"',
+        '"What is your character name?"',
+        '"Which difficulty do you prefer?"',
+        '"Would you like to save?"',
+        '"What is your team name?"'
     ]
 }
 

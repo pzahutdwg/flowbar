@@ -1,4 +1,5 @@
 import Arrow from "./arrow.js"
+import Chart from "./chart.js"
 import pickRandom from "./inputs.js"
 import Diamond from "./shapes/diamond.js"
 import Parallelogram from "./shapes/parallelogram.js"
@@ -22,17 +23,8 @@ resizeCanvas()
 export const shapes: Shape[] = []
 export const arrows: Arrow[] = []
 
-let r = new Rectangle(0, 0, 500, 250, pickRandom('rectangle'))
-let d = new Diamond(600, 0, 500, 500, pickRandom('diamond'))
-let p = new Parallelogram(50, 600, 500, 250, pickRandom('parallelogram'))
-
-let arrow = new Arrow(0, 0, 0, 0)
-arrow.outOf(r, 'bottom')
-arrow.pointTo(p, 'top')
-
-let arrow2 = new Arrow(0, 0, 0, 0)
-arrow2.outOf(p, 'right')
-arrow2.pointTo(d, 'bottom')
+let c = new Chart()
+c.generateChart(canvas)
 
 function main() {
     ctx.clearRect(0, 0, canvas.width, canvas.height)

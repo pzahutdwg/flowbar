@@ -1,7 +1,7 @@
 import Shape from "./shape.js";
 
 export default class Rectangle extends Shape {
-    type = 'Rectangle'
+    type = 'rectangle'
 
     constructor(x: number, y: number, w: number, h: number, text: string) {
         super(x, y, w, h, text)
