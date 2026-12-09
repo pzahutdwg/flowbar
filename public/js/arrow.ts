@@ -2,12 +2,12 @@ import { arrows } from "./main.js"
 import type Shape from "./shapes/shape.js"
 
 export default class Arrow {
-    x1: number
-    y1: number
-    x2: number
-    y2: number
+    x1: number = 0
+    y1: number = 0
+    x2: number = 0
+    y2: number = 0
 
-    constructor(x1: number, y1: number, x2: number, y2: number) {
+    constructor(x1: number = 0, y1: number = 0, x2: number = 0, y2: number = 0) {
         this.x1 = x1
         this.y1 = y1
         this.x2 = x2
